@@ -1,6 +1,16 @@
 {
   "runs": [
     {
+      "id": "2026-12-02_06-12-53",
+      "overall": "OK",
+      "total": 14,
+      "failed": 0,
+      "startedAt": "2026-12-02T06:12:54.022Z",
+      "finishedAt": "2026-12-02T06:13:36.050Z",
+      "durationMs": 42028,
+      "runJson": "reports/2026-12-02_06-12-53/run.json"
+    },
+    {
       "id": "2026-11-01_15-30-52",
       "overall": "OK",
       "total": 14,
