@@ -1,0 +1,151 @@
+{
+  "id": "2027-01-01_16-57-58",
+  "overall": "OK",
+  "total": 14,
+  "failed": 0,
+  "startedAt": "2027-01-01T16:57:58.910Z",
+  "finishedAt": "2027-01-01T16:58:31.124Z",
+  "durationMs": 32214,
+  "items": [
+    {
+      "name": "NYPC",
+      "url": "https://www.nypc.co.kr",
+      "status": "OK",
+      "httpStatus": 200,
+      "durationMs": 7337,
+      "error": null,
+      "screenshot": "reports/2027-01-01_16-57-58/01_nypc.png",
+      "checkedAt": "2027-01-01T16:57:58.910Z"
+    },
+    {
+      "name": "NDC",
+      "url": "https://ndc.nexon.com",
+      "status": "OK",
+      "httpStatus": 200,
+      "durationMs": 23327,
+      "error": null,
+      "screenshot": "reports/2027-01-01_16-57-58/02_ndc.png",
+      "checkedAt": "2027-01-01T16:57:58.911Z"
+    },
+    {
+      "name": "Nexon IP",
+      "url": "https://ip.nexon.com",
+      "status": "OK",
+      "httpStatus": 200,
+      "durationMs": 6337,
+      "error": null,
+      "screenshot": "reports/2027-01-01_16-57-58/03_nexon-ip.png",
+      "checkedAt": "2027-01-01T16:57:58.911Z"
+    },
+    {
+      "name": "Nexon HQ",
+      "url": "https://www.nexon-hq.com/",
+      "status": "OK",
+      "httpStatus": 200,
+      "durationMs": 3395,
+      "error": null,
+      "screenshot": "reports/2027-01-01_16-57-58/04_nexon-hq.png",
+      "checkedAt": "2027-01-01T16:58:05.328Z"
+    },
+    {
+      "name": "select all",
+      "url": "https://www.selectall.global/ko/about",
+      "status": "OK",
+      "httpStatus": 200,
+      "durationMs": 9696,
+      "error": null,
+      "screenshot": "reports/2027-01-01_16-57-58/05_select-all.png",
+      "checkedAt": "2027-01-01T16:58:06.312Z"
+    },
+    {
+      "name": "Nexon Space",
+      "url": "https://nexonspace.co.kr",
+      "status": "OK",
+      "httpStatus": 200,
+      "durationMs": 2485,
+      "error": null,
+      "screenshot": "reports/2027-01-01_16-57-58/06_nexon-space.png",
+      "checkedAt": "2027-01-01T16:58:08.772Z"
+    },
+    {
+      "name": "Nexon Computer Museum",
+      "url": "https://computermuseum.nexon.com",
+      "status": "OK",
+      "httpStatus": 200,
+      "durationMs": 5342,
+      "error": null,
+      "screenshot": "reports/2027-01-01_16-57-58/07_nexon-computer-museum.png",
+      "checkedAt": "2027-01-01T16:58:11.324Z"
+    },
+    {
+      "name": "Nexon Hero",
+      "url": "https://www.nexonfoundation.org/nexonhero",
+      "status": "OK",
+      "httpStatus": 200,
+      "durationMs": 6188,
+      "error": null,
+      "screenshot": "reports/2027-01-01_16-57-58/08_nexon-hero.png",
+      "checkedAt": "2027-01-01T16:58:16.057Z"
+    },
+    {
+      "name": "Nexon Company",
+      "url": "https://company.nexon.com/ko/",
+      "status": "OK",
+      "httpStatus": 200,
+      "durationMs": 2111,
+      "error": null,
+      "screenshot": "reports/2027-01-01_16-57-58/09_nexon-company.png",
+      "checkedAt": "2027-01-01T16:58:16.775Z"
+    },
+    {
+      "name": "Nexon Blog",
+      "url": "https://blog.nexon.com/",
+      "status": "OK",
+      "httpStatus": 200,
+      "durationMs": 4615,
+      "error": null,
+      "screenshot": "reports/2027-01-01_16-57-58/10_nexon-blog.png",
+      "checkedAt": "2027-01-01T16:58:18.938Z"
+    },
+    {
+      "name": "Nexon Networks",
+      "url": "https://nexon-networks.com/",
+      "status": "OK",
+      "httpStatus": 200,
+      "durationMs": 4564,
+      "error": null,
+      "screenshot": "reports/2027-01-01_16-57-58/11_nexon-networks.png",
+      "checkedAt": "2027-01-01T16:58:22.323Z"
+    },
+    {
+      "name": "Nexon Pressroom",
+      "url": "https://pressroom.nexon.com/",
+      "status": "OK",
+      "httpStatus": 200,
+      "durationMs": 4591,
+      "error": null,
+      "screenshot": "reports/2027-01-01_16-57-58/12_nexon-pressroom.png",
+      "checkedAt": "2027-01-01T16:58:22.330Z"
+    },
+    {
+      "name": "Nexon Brand",
+      "url": "https://brand.nexon.com/",
+      "status": "OK",
+      "httpStatus": 200,
+      "durationMs": 5863,
+      "error": null,
+      "screenshot": "reports/2027-01-01_16-57-58/13_nexon-brand.png",
+      "checkedAt": "2027-01-01T16:58:23.618Z"
+    },
+    {
+      "name": "Nexon Foundation",
+      "url": "https://www.nexonfoundation.org/",
+      "status": "OK",
+      "httpStatus": 200,
+      "durationMs": 3999,
+      "error": null,
+      "screenshot": "reports/2027-01-01_16-57-58/14_nexon-foundation.png",
+      "checkedAt": "2027-01-01T16:58:26.989Z"
+    }
+  ]
+}
